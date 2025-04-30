@@ -1,1 +1,1 @@
-Welcome to the phazertec wiki!
+Seja bem Vindo ao Wiki da phazertec 
