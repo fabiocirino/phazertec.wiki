@@ -1,8 +1,8 @@
 
-==========================================================
+======================
 SCRIPT ZABBIX 6.4.18 
-==========================================================
-* 
+======================,
+
 -- CONTAINER SERVER
 
 docker run -it --name DC_zabbix64-18-server 
@@ -47,4 +47,6 @@ docker run -it --name DC_zabbix64-18-web
 -e POSTGRES_PASSWORD="1W@#BVw44A" 
 -v /docker/dc/ssl/zabbix:/etc/ssl/nginx:ro 
 -d zabbix/zabbix-web-nginx-pgsql:6.4.18-ubuntu
+
+
 
