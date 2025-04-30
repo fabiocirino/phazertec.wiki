@@ -3,12 +3,12 @@
 # SCRIPT ZABBIX 6.4.18 
 # ======================
 
-> -- CONTAINER SERVER`
+-- CONTAINER SERVER`
 
-> docker run -it --name DC_zabbix64-18-server `
-> --restart always `
-> -p 10050:10050 `
-> -p 10051:10051 `
+docker run -it --name DC_zabbix64-18-server `
+--restart always `
+-p 10050:10050 `
+-p 10051:10051 `
 --link DC_zabbix64-agent2:zabbix-agent2 `
 --link DC_zabbix64-snmptraps:zabbix-snmptraps `
 -e DB_SERVER_HOST="10.2.1.115" `
